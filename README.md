@@ -2,6 +2,12 @@
 
 Predicting whether a Brazilian e-commerce order ends with a satisfied customer, from the order's own numbers.
 
+## Figure
+
+![Correlation heatmap](docs/images/fig-brazil-orders-correlation-heatmap.png)
+
+*The notebook's correlation heatmap for the order table: review score against arrival days -0.20 and shipping days -0.16, shipping against arrival 0.89.*
+
 ## What is here
 
 | Path | What it is |
