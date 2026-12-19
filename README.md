@@ -22,6 +22,8 @@ Predicting whether a Brazilian e-commerce order ends with a satisfied customer, 
 
 Kaggle notebook: [olist-order-satisfaction-five-models](https://www.kaggle.com/code/elsayedelmandoh/olist-order-satisfaction-five-models) - the merged table rebuilt from the eight CSVs, the descriptive numbers, and five classifiers retrained on one split, all in a fresh Kaggle run.
 
+Weights & Biases: [olist-order-satisfaction-five-models](https://forge.coreweave.com/wandb/elsayedelmandoh7/olist-order-satisfaction-five-models) - the logged run.
+
 ## The app
 
 `app/app.py` loads `Models/KNN_2_june_3.pkl`, asks for a price, a freight value and a payment value, and predicts whether the customer is satisfied or not:
